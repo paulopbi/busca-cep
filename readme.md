@@ -49,7 +49,7 @@ Com uma interface simples e intuitiva, o usuário pode inserir um CEP válido e 
   - Utilização do `try/catch/finally` para garantir que a aplicação não quebre.
   - Implementação de diferentes tipos de alertas (`sucesso`, `erro`, `informação`, `aviso`) para melhorar a comunicação com o usuário.
 - **Acessibilidade**
-  - Uso de atributos ARIA para melhorar a acessibilidade da aplicação.
+  - Uso de atributos _ARIA_ para melhorar a acessibilidade da aplicação.
 - **Mobile First**
   - Desenvolvimento da aplicação priorizando a experiência em dispositivos móveis.
 
